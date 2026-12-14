@@ -1,0 +1,6 @@
+{
+  "name": "SM CONSTRUCTION",
+  "description": "Complete construction business management PWA for projects, estimates, quotations, finances, labour, materials, and photo gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="navyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="100%" stop-color="#14325C"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D06B"/>
+      <stop offset="100%" stop-color="#C89B2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#navyBg)"/>
+  <!-- Architectural Roof & Pillars (15% safe zone margin) -->
+  <path d="M112 248 L256 128 L400 248 L374 248 L256 150 L138 248 Z" fill="url(#goldAccent)"/>
+  <rect x="164" y="256" width="32" height="128" rx="4" fill="#FFFFFF"/>
+  <rect x="240" y="220" width="32" height="164" rx="4" fill="url(#goldAccent)"/>
+  <rect x="316" y="256" width="32" height="128" rx="4" fill="#FFFFFF"/>
+  <rect x="136" y="384" width="240" height="18" rx="4" fill="url(#goldAccent)"/>
+</svg>
